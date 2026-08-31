@@ -88,9 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     })
                 });
 
-                // Service 2: FormSubmit.co (CC Account: darshangadhave10@gmail.com)
+                // Service 2: FormSubmit.co (CC Account: 01foundersoffice@gmail.com)
                 // This will forward the same lead to your second email instantly.
-                const req2 = fetch("https://formsubmit.co/ajax/darshangadhave10@gmail.com", {
+                const req2 = fetch("https://formsubmit.co/ajax/01foundersoffice@gmail.com", {
                     method: "POST",
                     headers: { "Content-Type": "application/json", "Accept": "application/json" },
                     body: JSON.stringify({
@@ -535,8 +535,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     })
                 });
 
-                // Service 2: FormSubmit.co (CC Account: xpandventures2024@gmail.com)
-                const req2 = fetch("https://formsubmit.co/ajax/xpandventures2024@gmail.com", {
+                // Service 2: FormSubmit.co (CC Account: 01foundersoffice@gmail.com)
+                const req2 = fetch("https://formsubmit.co/ajax/01foundersoffice@gmail.com", {
                     method: "POST",
                     headers: { "Content-Type": "application/json", "Accept": "application/json" },
                     body: JSON.stringify({

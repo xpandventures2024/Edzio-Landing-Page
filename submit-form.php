@@ -18,7 +18,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $city        = strip_tags($data['city']);
     $destination = strip_tags($data['destination']);
 
-    $to = "xpandventures2024@gmail.com, darshangadhave10@gmail.com";
+    $to = "01foundersoffice@gmail.com";
     $subject = "New Lead: Edzio Study Abroad Inquiry";
 
     $message = "You have received a new lead from Edzio Website:\n\n";
@@ -28,7 +28,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $message .= "City: " . $city . "\n";
     $message .= "Preferred Destination: " . $destination . "\n";
 
-    $headers = "From: Edzio Website <xpandventures2024@gmail.com>\r\n";
+    $headers = "From: Edzio Website <01foundersoffice@gmail.com>\r\n";
     $headers .= "Reply-To: " . $email . "\r\n";
     $headers .= "X-Mailer: PHP/" . phpversion();
 
